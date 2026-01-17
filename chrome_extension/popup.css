@@ -1,0 +1,112 @@
+* {
+  font-family: 'Space Grotesk', 'Segoe UI', sans-serif;
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  width: 320px;
+  background: radial-gradient(circle at top, #0f172a, #020617);
+  color: #f1f5f9;
+  min-height: 360px;
+}
+
+main {
+  padding: 16px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+h1 {
+  font-size: 20px;
+  margin: 0;
+  letter-spacing: 0.05em;
+}
+
+.hint {
+  font-size: 12px;
+  color: #cbd5f5;
+  background: rgba(148, 163, 184, 0.15);
+  padding: 8px;
+  border-radius: 8px;
+}
+
+.controls {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 8px;
+}
+
+.keywords {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.keywords textarea {
+  border-radius: 12px;
+  border: none;
+  padding: 10px;
+  resize: vertical;
+  min-height: 48px;
+  background: rgba(15, 23, 42, 0.6);
+  color: #f8fafc;
+  font-size: 13px;
+}
+
+.keywords label {
+  font-size: 13px;
+  font-weight: 600;
+}
+
+button {
+  border: none;
+  border-radius: 999px;
+  padding: 10px 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+  box-shadow: none;
+}
+
+#startBtn {
+  background: linear-gradient(135deg, #34d399, #10b981);
+  color: #021b10;
+}
+
+#stopBtn {
+  background: linear-gradient(135deg, #f87171, #ef4444);
+  color: #2a0202;
+}
+
+#exportBtn {
+  grid-column: span 2;
+  background: linear-gradient(135deg, #60a5fa, #3b82f6);
+  color: #011126;
+}
+
+.status {
+  padding: 10px;
+  border-radius: 8px;
+  background: rgba(255, 255, 255, 0.08);
+  min-height: 48px;
+}
+
+.inline {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 13px;
+}
+
+.ghost {
+  background: transparent;
+  border: 1px solid rgba(148, 163, 184, 0.6);
+  color: #cbd5f5;
+}

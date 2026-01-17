@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Tweet Scraper</title>
+    <link rel="stylesheet" href="popup.css" />
+  </head>
+  <body>
+    <main>
+      <h1>Tweet Scraper</h1>
+      <p class="hint">
+        Open the profile (e.g., <code>https://x.com/username</code>), then use the
+        controls below. Keep the tab focused so the script can scroll and load more tweets.
+      </p>
+      <div class="controls">
+        <button id="startBtn">Start scraping</button>
+        <button id="stopBtn" disabled>Stop</button>
+        <button id="exportBtn" disabled>Export CSV</button>
+      </div>
+      <section class="keywords">
+        <label for="keywordsInput">Keywords (comma separated):</label>
+        <textarea
+          id="keywordsInput"
+          placeholder="Example: defi, launch, giveaway"
+          rows="2"
+        ></textarea>
+        <small class="hint">Tweets must contain at least one keyword when provided.</small>
+      </section>
+      <div class="status" id="status">Idle</div>
+      <label class="inline">
+        <input type="checkbox" id="autoScrollToggle" checked /> Auto-scroll while scraping
+      </label>
+      <button id="clearBtn" class="ghost" disabled>Clear collected tweets</button>
+    </main>
+    <script src="popup.js"></script>
+  </body>
+</html>
